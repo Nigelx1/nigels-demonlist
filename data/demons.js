@@ -74,7 +74,7 @@ window.DEMONS = [
       },
       "songOfficial": false
     },
-    "aredlPosition": 356
+    "aredlPosition": 359
   },
   {
     "id": 78248443,
@@ -112,7 +112,7 @@ window.DEMONS = [
       },
       "songOfficial": false
     },
-    "aredlPosition": 691
+    "aredlPosition": 697
   },
   {
     "id": 10565740,
@@ -152,7 +152,7 @@ window.DEMONS = [
       },
       "songOfficial": false
     },
-    "aredlPosition": 865
+    "aredlPosition": 873
   },
   {
     "id": 93752979,
@@ -191,7 +191,7 @@ window.DEMONS = [
       },
       "songOfficial": false
     },
-    "aredlPosition": 955
+    "aredlPosition": 964
   },
   {
     "id": 89976481,
@@ -230,7 +230,7 @@ window.DEMONS = [
       },
       "songOfficial": false
     },
-    "aredlPosition": 1145
+    "aredlPosition": 1156
   },
   {
     "id": 119653522,
@@ -269,7 +269,7 @@ window.DEMONS = [
       },
       "songOfficial": false
     },
-    "aredlPosition": 1241
+    "aredlPosition": 1253
   },
   {
     "id": 30219145,
@@ -307,14 +307,14 @@ window.DEMONS = [
       },
       "songOfficial": false
     },
-    "aredlPosition": 1406
+    "aredlPosition": 1418
   },
   {
     "id": 114933189,
     "position": 8,
     "name": "Through The Decay",
     "difficulty": "Extreme",
-    "rating": 20.09,
+    "rating": 20.1,
     "publisher": "sparktwo",
     "creators": [
       "sparktwo"
@@ -346,7 +346,7 @@ window.DEMONS = [
       },
       "songOfficial": false
     },
-    "aredlPosition": 1622
+    "aredlPosition": 1634
   },
   {
     "id": 61137742,
@@ -919,7 +919,7 @@ window.DEMONS = [
     "position": 23,
     "name": "Forest Temple",
     "difficulty": "Hard",
-    "rating": 13.94,
+    "rating": 13.95,
     "publisher": "Michigun",
     "creators": [
       "Michigun"
@@ -1169,7 +1169,7 @@ window.DEMONS = [
     "position": 29,
     "name": "Entropic Dreams",
     "difficulty": "Hard",
-    "rating": 9.96,
+    "rating": 9.95,
     "publisher": "LepszyGD",
     "creators": [
       "LepszyGD"
@@ -1208,7 +1208,7 @@ window.DEMONS = [
     "position": 30,
     "name": "Biru",
     "difficulty": "Medium",
-    "rating": 9.86,
+    "rating": 9.87,
     "publisher": "JonathanGD",
     "creators": [
       "JonathanGD"
@@ -1324,7 +1324,7 @@ window.DEMONS = [
     "position": 33,
     "name": "Sakupen Egg",
     "difficulty": "Medium",
-    "rating": 6.96,
+    "rating": 6.97,
     "publisher": "Sivlol",
     "creators": [
       "Sivlol"
@@ -1362,7 +1362,7 @@ window.DEMONS = [
     "position": 34,
     "name": "Rising Down",
     "difficulty": "Medium",
-    "rating": 6.94,
+    "rating": 6.95,
     "publisher": "Small",
     "creators": [
       "Small"
@@ -1446,7 +1446,7 @@ window.DEMONS = [
     "position": 36,
     "name": "potal",
     "difficulty": "Medium",
-    "rating": 6.3,
+    "rating": 6.29,
     "publisher": "Sillow",
     "creators": [
       "Sillow"
@@ -1484,7 +1484,7 @@ window.DEMONS = [
     "position": 37,
     "name": "Lonely travel",
     "difficulty": "Medium",
-    "rating": 6.23,
+    "rating": 6.24,
     "publisher": "FunnyGame",
     "creators": [
       "FunnyGame"
@@ -1638,7 +1638,7 @@ window.DEMONS = [
     "position": 41,
     "name": "Zafari",
     "difficulty": "Easy",
-    "rating": 4.9,
+    "rating": 4.91,
     "publisher": "Rustam",
     "creators": [
       "Rustam"
@@ -1833,7 +1833,7 @@ window.DEMONS = [
     "position": 46,
     "name": "well being spot",
     "difficulty": "Easy",
-    "rating": 3.62,
+    "rating": 3.61,
     "publisher": "2003devin",
     "creators": [
       "2003devin"
@@ -1949,7 +1949,7 @@ window.DEMONS = [
     "position": 49,
     "name": "Theory of Everything 2",
     "difficulty": "Official",
-    "rating": 3.05,
+    "rating": 3.06,
     "publisher": "RobTop",
     "creators": [
       "RobTop"
