@@ -119,7 +119,7 @@ window.DEMONS = [
     "position": 3,
     "name": "Bloodbath",
     "difficulty": "Extreme",
-    "rating": 23.97,
+    "rating": 23.98,
     "publisher": "Riot",
     "creators": [
       "Riot"
@@ -237,7 +237,7 @@ window.DEMONS = [
     "position": 6,
     "name": "Steel Terrors",
     "difficulty": "Extreme",
-    "rating": 21.51,
+    "rating": 21.52,
     "publisher": "DreamZoneGD",
     "creators": [
       "DreamZoneGD"
@@ -269,14 +269,14 @@ window.DEMONS = [
       },
       "songOfficial": false
     },
-    "aredlPosition": 1253
+    "aredlPosition": 1254
   },
   {
     "id": 30219145,
     "position": 7,
     "name": "HyperSonic",
     "difficulty": "Extreme",
-    "rating": 21,
+    "rating": 21.01,
     "publisher": "ViPriN",
     "creators": [
       "ViPriN"
@@ -550,7 +550,7 @@ window.DEMONS = [
     "position": 14,
     "name": "Supersonic",
     "difficulty": "Insane",
-    "rating": 16.88,
+    "rating": 16.87,
     "publisher": "ZenthicAlpha",
     "creators": [
       "ZenthicAlpha"
@@ -957,7 +957,7 @@ window.DEMONS = [
     "position": 24,
     "name": "Future Funk",
     "difficulty": "Hard",
-    "rating": 12.96,
+    "rating": 12.95,
     "publisher": "JonathanGD",
     "creators": [
       "JonathanGD"
@@ -1285,7 +1285,7 @@ window.DEMONS = [
     "position": 32,
     "name": "evolutionary theory",
     "difficulty": "Medium",
-    "rating": 7.88,
+    "rating": 7.86,
     "publisher": "MAYEROSA",
     "creators": [
       "MAYEROSA"
@@ -2136,7 +2136,7 @@ window.DEMONS = [
     "position": 54,
     "name": "Space Circles",
     "difficulty": "Easy",
-    "rating": 2.88,
+    "rating": 2.89,
     "publisher": "SUOMI",
     "creators": [
       "SUOMI"
@@ -2320,7 +2320,7 @@ window.DEMONS = [
     "position": 59,
     "name": "PXTTXRN SXXKXR",
     "difficulty": "Easy",
-    "rating": 2.04,
+    "rating": 2.05,
     "publisher": "Viot",
     "creators": [
       "Viot"
@@ -3025,7 +3025,7 @@ window.DEMONS = [
     "position": 77,
     "name": "Eternal",
     "difficulty": "Easy",
-    "rating": 1.04,
+    "rating": 1.05,
     "publisher": "YunHaSeu14",
     "creators": [
       "YunHaSeu14"

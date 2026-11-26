@@ -166,7 +166,7 @@ window.GOAL_LEVELS = {
     "publisher": "CatGeo",
     "difficulty": "Extreme",
     "rating": 20.29,
-    "aredlPosition": 1600,
+    "aredlPosition": 1601,
     "levelId": 107341811,
     "description": "After many months of hard work and 13.3k atts I'm proud to present my new best level, PRISMATIC! 65.1k obj - 1.9k groups - 2.9k triggers - 2m 14s - Hope you enjoy! :3",
     "requirementPercent": 100,
