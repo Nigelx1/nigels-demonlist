@@ -42,7 +42,7 @@ window.DEMONS = [
     "position": 1,
     "name": "Ghoul",
     "difficulty": "Extreme",
-    "rating": 30.61,
+    "rating": 30.62,
     "publisher": "XavT",
     "creators": [
       "XavT"
@@ -112,7 +112,7 @@ window.DEMONS = [
       },
       "songOfficial": false
     },
-    "aredlPosition": 697
+    "aredlPosition": 699
   },
   {
     "id": 10565740,
@@ -152,7 +152,7 @@ window.DEMONS = [
       },
       "songOfficial": false
     },
-    "aredlPosition": 873
+    "aredlPosition": 876
   },
   {
     "id": 93752979,
@@ -191,7 +191,7 @@ window.DEMONS = [
       },
       "songOfficial": false
     },
-    "aredlPosition": 964
+    "aredlPosition": 967
   },
   {
     "id": 89976481,
@@ -230,7 +230,7 @@ window.DEMONS = [
       },
       "songOfficial": false
     },
-    "aredlPosition": 1156
+    "aredlPosition": 1162
   },
   {
     "id": 119653522,
@@ -269,7 +269,7 @@ window.DEMONS = [
       },
       "songOfficial": false
     },
-    "aredlPosition": 1254
+    "aredlPosition": 1260
   },
   {
     "id": 30219145,
@@ -307,7 +307,7 @@ window.DEMONS = [
       },
       "songOfficial": false
     },
-    "aredlPosition": 1418
+    "aredlPosition": 1423
   },
   {
     "id": 114933189,
@@ -346,7 +346,7 @@ window.DEMONS = [
       },
       "songOfficial": false
     },
-    "aredlPosition": 1634
+    "aredlPosition": 1642
   },
   {
     "id": 61137742,
@@ -510,7 +510,7 @@ window.DEMONS = [
     "position": 13,
     "name": "Dark Travel",
     "difficulty": "Insane",
-    "rating": 16.95,
+    "rating": 16.94,
     "publisher": "JonathanGD",
     "creators": [
       "JonathanGD"
@@ -595,7 +595,7 @@ window.DEMONS = [
     "position": 15,
     "name": "Dream Travel",
     "difficulty": "Insane",
-    "rating": 16.79,
+    "rating": 16.8,
     "publisher": "SuprianGD",
     "creators": [
       "SuprianGD"
@@ -919,7 +919,7 @@ window.DEMONS = [
     "position": 23,
     "name": "Forest Temple",
     "difficulty": "Hard",
-    "rating": 13.95,
+    "rating": 13.94,
     "publisher": "Michigun",
     "creators": [
       "Michigun"
@@ -1052,7 +1052,7 @@ window.DEMONS = [
     "position": 26,
     "name": "Tidal Line",
     "difficulty": "Hard",
-    "rating": 10.21,
+    "rating": 10.2,
     "publisher": "Sp4rce",
     "creators": [
       "Sp4rce"
@@ -1362,7 +1362,7 @@ window.DEMONS = [
     "position": 34,
     "name": "Rising Down",
     "difficulty": "Medium",
-    "rating": 6.95,
+    "rating": 6.94,
     "publisher": "Small",
     "creators": [
       "Small"
@@ -1484,7 +1484,7 @@ window.DEMONS = [
     "position": 37,
     "name": "Lonely travel",
     "difficulty": "Medium",
-    "rating": 6.24,
+    "rating": 6.23,
     "publisher": "FunnyGame",
     "creators": [
       "FunnyGame"
@@ -1599,7 +1599,7 @@ window.DEMONS = [
     "position": 40,
     "name": "penguin industries",
     "difficulty": "Medium",
-    "rating": 5.3,
+    "rating": 5.29,
     "publisher": "Unknown1276",
     "creators": [
       "Unknown1276"
@@ -1833,7 +1833,7 @@ window.DEMONS = [
     "position": 46,
     "name": "well being spot",
     "difficulty": "Easy",
-    "rating": 3.61,
+    "rating": 3.62,
     "publisher": "2003devin",
     "creators": [
       "2003devin"
@@ -1872,7 +1872,7 @@ window.DEMONS = [
     "position": 47,
     "name": "MUNDUS SANGUINANS",
     "difficulty": "Easy",
-    "rating": 3.22,
+    "rating": 3.21,
     "publisher": "1MadJack1",
     "creators": [
       "1MadJack1"
@@ -2136,7 +2136,7 @@ window.DEMONS = [
     "position": 54,
     "name": "Space Circles",
     "difficulty": "Easy",
-    "rating": 2.89,
+    "rating": 2.88,
     "publisher": "SUOMI",
     "creators": [
       "SUOMI"
@@ -2206,7 +2206,7 @@ window.DEMONS = [
     "position": 56,
     "name": "Ruined Planet",
     "difficulty": "Easy",
-    "rating": 2.78,
+    "rating": 2.79,
     "publisher": "Ene",
     "creators": [
       "Ene"
@@ -2244,7 +2244,7 @@ window.DEMONS = [
     "position": 57,
     "name": "Endless Descent",
     "difficulty": "Easy",
-    "rating": 2.69,
+    "rating": 2.68,
     "publisher": "Ph4lip",
     "creators": [
       "Ph4lip"
@@ -2320,7 +2320,7 @@ window.DEMONS = [
     "position": 59,
     "name": "PXTTXRN SXXKXR",
     "difficulty": "Easy",
-    "rating": 2.05,
+    "rating": 2.04,
     "publisher": "Viot",
     "creators": [
       "Viot"
@@ -2552,7 +2552,7 @@ window.DEMONS = [
     "position": 65,
     "name": "The Farewell",
     "difficulty": "Easy",
-    "rating": 1.8,
+    "rating": 1.81,
     "publisher": "JonathanGD",
     "creators": [
       "JonathanGD"
@@ -2591,7 +2591,7 @@ window.DEMONS = [
     "position": 66,
     "name": "The Long Walk Home",
     "difficulty": "Easy",
-    "rating": 1.72,
+    "rating": 1.73,
     "publisher": "Renn241",
     "creators": [
       "Renn241"
@@ -2912,7 +2912,7 @@ window.DEMONS = [
     "position": 74,
     "name": "demon mixed",
     "difficulty": "Easy",
-    "rating": 1.11,
+    "rating": 1.1,
     "publisher": "RealOggY",
     "creators": [
       "RealOggY"
@@ -3025,7 +3025,7 @@ window.DEMONS = [
     "position": 77,
     "name": "Eternal",
     "difficulty": "Easy",
-    "rating": 1.05,
+    "rating": 1.04,
     "publisher": "YunHaSeu14",
     "creators": [
       "YunHaSeu14"
