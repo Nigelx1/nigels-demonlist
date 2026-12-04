@@ -74,14 +74,14 @@ window.DEMONS = [
       },
       "songOfficial": false
     },
-    "aredlPosition": 359
+    "aredlPosition": 361
   },
   {
     "id": 78248443,
     "position": 2,
     "name": "Worse Trip",
     "difficulty": "Extreme",
-    "rating": 26.17,
+    "rating": 26.16,
     "publisher": "Loltad",
     "creators": [
       "Loltad"
@@ -112,14 +112,14 @@ window.DEMONS = [
       },
       "songOfficial": false
     },
-    "aredlPosition": 699
+    "aredlPosition": 701
   },
   {
     "id": 10565740,
     "position": 3,
     "name": "Bloodbath",
     "difficulty": "Extreme",
-    "rating": 23.98,
+    "rating": 23.97,
     "publisher": "Riot",
     "creators": [
       "Riot"
@@ -152,7 +152,7 @@ window.DEMONS = [
       },
       "songOfficial": false
     },
-    "aredlPosition": 876
+    "aredlPosition": 878
   },
   {
     "id": 93752979,
@@ -191,7 +191,7 @@ window.DEMONS = [
       },
       "songOfficial": false
     },
-    "aredlPosition": 967
+    "aredlPosition": 969
   },
   {
     "id": 89976481,
@@ -230,7 +230,7 @@ window.DEMONS = [
       },
       "songOfficial": false
     },
-    "aredlPosition": 1162
+    "aredlPosition": 1164
   },
   {
     "id": 119653522,
@@ -269,7 +269,7 @@ window.DEMONS = [
       },
       "songOfficial": false
     },
-    "aredlPosition": 1260
+    "aredlPosition": 1263
   },
   {
     "id": 30219145,
@@ -307,7 +307,7 @@ window.DEMONS = [
       },
       "songOfficial": false
     },
-    "aredlPosition": 1423
+    "aredlPosition": 1427
   },
   {
     "id": 114933189,
@@ -346,7 +346,7 @@ window.DEMONS = [
       },
       "songOfficial": false
     },
-    "aredlPosition": 1642
+    "aredlPosition": 1646
   },
   {
     "id": 61137742,
@@ -550,7 +550,7 @@ window.DEMONS = [
     "position": 14,
     "name": "Supersonic",
     "difficulty": "Insane",
-    "rating": 16.87,
+    "rating": 16.88,
     "publisher": "ZenthicAlpha",
     "creators": [
       "ZenthicAlpha"
@@ -919,7 +919,7 @@ window.DEMONS = [
     "position": 23,
     "name": "Forest Temple",
     "difficulty": "Hard",
-    "rating": 13.94,
+    "rating": 13.95,
     "publisher": "Michigun",
     "creators": [
       "Michigun"
@@ -1002,7 +1002,7 @@ window.DEMONS = [
     "position": 25,
     "name": "Nine Circles",
     "difficulty": "Hard",
-    "rating": 11.15,
+    "rating": 11.16,
     "publisher": "Zobros",
     "creators": [
       "Zobros"
@@ -1362,7 +1362,7 @@ window.DEMONS = [
     "position": 34,
     "name": "Rising Down",
     "difficulty": "Medium",
-    "rating": 6.94,
+    "rating": 6.95,
     "publisher": "Small",
     "creators": [
       "Small"
@@ -1484,7 +1484,7 @@ window.DEMONS = [
     "position": 37,
     "name": "Lonely travel",
     "difficulty": "Medium",
-    "rating": 6.23,
+    "rating": 6.24,
     "publisher": "FunnyGame",
     "creators": [
       "FunnyGame"
@@ -2136,7 +2136,7 @@ window.DEMONS = [
     "position": 54,
     "name": "Space Circles",
     "difficulty": "Easy",
-    "rating": 2.88,
+    "rating": 2.89,
     "publisher": "SUOMI",
     "creators": [
       "SUOMI"
@@ -2552,7 +2552,7 @@ window.DEMONS = [
     "position": 65,
     "name": "The Farewell",
     "difficulty": "Easy",
-    "rating": 1.81,
+    "rating": 1.8,
     "publisher": "JonathanGD",
     "creators": [
       "JonathanGD"
@@ -2630,7 +2630,7 @@ window.DEMONS = [
     "position": 67,
     "name": "Lights And Thunder",
     "difficulty": "Easy",
-    "rating": 1.62,
+    "rating": 1.63,
     "publisher": "Lyod",
     "creators": [
       "Lyod"
@@ -2912,7 +2912,7 @@ window.DEMONS = [
     "position": 74,
     "name": "demon mixed",
     "difficulty": "Easy",
-    "rating": 1.1,
+    "rating": 1.11,
     "publisher": "RealOggY",
     "creators": [
       "RealOggY"
