@@ -81,7 +81,7 @@ window.DEMONS = [
     "position": 2,
     "name": "Worse Trip",
     "difficulty": "Extreme",
-    "rating": 26.16,
+    "rating": 26.15,
     "publisher": "Loltad",
     "creators": [
       "Loltad"
@@ -112,7 +112,7 @@ window.DEMONS = [
       },
       "songOfficial": false
     },
-    "aredlPosition": 701
+    "aredlPosition": 702
   },
   {
     "id": 10565740,
@@ -152,7 +152,7 @@ window.DEMONS = [
       },
       "songOfficial": false
     },
-    "aredlPosition": 878
+    "aredlPosition": 879
   },
   {
     "id": 93752979,
@@ -191,7 +191,7 @@ window.DEMONS = [
       },
       "songOfficial": false
     },
-    "aredlPosition": 969
+    "aredlPosition": 970
   },
   {
     "id": 89976481,
@@ -230,14 +230,14 @@ window.DEMONS = [
       },
       "songOfficial": false
     },
-    "aredlPosition": 1164
+    "aredlPosition": 1165
   },
   {
     "id": 119653522,
     "position": 6,
     "name": "Steel Terrors",
     "difficulty": "Extreme",
-    "rating": 21.52,
+    "rating": 21.53,
     "publisher": "DreamZoneGD",
     "creators": [
       "DreamZoneGD"
@@ -269,7 +269,7 @@ window.DEMONS = [
       },
       "songOfficial": false
     },
-    "aredlPosition": 1263
+    "aredlPosition": 1266
   },
   {
     "id": 30219145,
@@ -307,7 +307,7 @@ window.DEMONS = [
       },
       "songOfficial": false
     },
-    "aredlPosition": 1427
+    "aredlPosition": 1432
   },
   {
     "id": 114933189,
@@ -346,7 +346,7 @@ window.DEMONS = [
       },
       "songOfficial": false
     },
-    "aredlPosition": 1646
+    "aredlPosition": 1652
   },
   {
     "id": 61137742,
@@ -1052,7 +1052,7 @@ window.DEMONS = [
     "position": 26,
     "name": "Tidal Line",
     "difficulty": "Hard",
-    "rating": 10.2,
+    "rating": 10.19,
     "publisher": "Sp4rce",
     "creators": [
       "Sp4rce"
@@ -1091,7 +1091,7 @@ window.DEMONS = [
     "position": 27,
     "name": "Space Invaders",
     "difficulty": "Hard",
-    "rating": 10.16,
+    "rating": 10.15,
     "publisher": "DeeperSpace",
     "creators": [
       "DeeperSpace"
@@ -1169,7 +1169,7 @@ window.DEMONS = [
     "position": 29,
     "name": "Entropic Dreams",
     "difficulty": "Hard",
-    "rating": 9.95,
+    "rating": 9.94,
     "publisher": "LepszyGD",
     "creators": [
       "LepszyGD"
@@ -1599,7 +1599,7 @@ window.DEMONS = [
     "position": 40,
     "name": "penguin industries",
     "difficulty": "Medium",
-    "rating": 5.29,
+    "rating": 5.3,
     "publisher": "Unknown1276",
     "creators": [
       "Unknown1276"
@@ -1833,7 +1833,7 @@ window.DEMONS = [
     "position": 46,
     "name": "well being spot",
     "difficulty": "Easy",
-    "rating": 3.62,
+    "rating": 3.61,
     "publisher": "2003devin",
     "creators": [
       "2003devin"
@@ -2174,7 +2174,7 @@ window.DEMONS = [
     "position": 55,
     "name": "Clubstep",
     "difficulty": "Official",
-    "rating": 2.83,
+    "rating": 2.84,
     "publisher": "RobTop",
     "creators": [
       "RobTop"
