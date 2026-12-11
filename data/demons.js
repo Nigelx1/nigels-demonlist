@@ -74,7 +74,7 @@ window.DEMONS = [
       },
       "songOfficial": false
     },
-    "aredlPosition": 361
+    "aredlPosition": 362
   },
   {
     "id": 78248443,
@@ -112,14 +112,14 @@ window.DEMONS = [
       },
       "songOfficial": false
     },
-    "aredlPosition": 702
+    "aredlPosition": 703
   },
   {
     "id": 10565740,
     "position": 3,
     "name": "Bloodbath",
     "difficulty": "Extreme",
-    "rating": 23.97,
+    "rating": 23.98,
     "publisher": "Riot",
     "creators": [
       "Riot"
@@ -152,7 +152,7 @@ window.DEMONS = [
       },
       "songOfficial": false
     },
-    "aredlPosition": 879
+    "aredlPosition": 881
   },
   {
     "id": 93752979,
@@ -191,7 +191,7 @@ window.DEMONS = [
       },
       "songOfficial": false
     },
-    "aredlPosition": 970
+    "aredlPosition": 972
   },
   {
     "id": 89976481,
@@ -230,7 +230,7 @@ window.DEMONS = [
       },
       "songOfficial": false
     },
-    "aredlPosition": 1165
+    "aredlPosition": 1168
   },
   {
     "id": 119653522,
@@ -269,7 +269,7 @@ window.DEMONS = [
       },
       "songOfficial": false
     },
-    "aredlPosition": 1266
+    "aredlPosition": 1270
   },
   {
     "id": 30219145,
@@ -307,7 +307,7 @@ window.DEMONS = [
       },
       "songOfficial": false
     },
-    "aredlPosition": 1432
+    "aredlPosition": 1437
   },
   {
     "id": 114933189,
@@ -346,7 +346,7 @@ window.DEMONS = [
       },
       "songOfficial": false
     },
-    "aredlPosition": 1652
+    "aredlPosition": 1659
   },
   {
     "id": 61137742,
@@ -550,7 +550,7 @@ window.DEMONS = [
     "position": 14,
     "name": "Supersonic",
     "difficulty": "Insane",
-    "rating": 16.88,
+    "rating": 16.87,
     "publisher": "ZenthicAlpha",
     "creators": [
       "ZenthicAlpha"
@@ -1048,47 +1048,8 @@ window.DEMONS = [
     "aredlPosition": null
   },
   {
-    "id": 104968496,
-    "position": 26,
-    "name": "Tidal Line",
-    "difficulty": "Hard",
-    "rating": 10.19,
-    "publisher": "Sp4rce",
-    "creators": [
-      "Sp4rce"
-    ],
-    "verifier": "Nigel",
-    "videoUrl": "https://www.youtube.com/watch?v=cfXQ1ZrKiNY",
-    "thumbnailUrl": "https://i.ytimg.com/vi/cfXQ1ZrKiNY/maxresdefault.jpg",
-    "levelId": 104968496,
-    "description": "175k Obj solo level, a Dancing Line version of Tidal Wave! Original level built by OniLink & More. Tap to change direction! Verified by: NatikosOriginal",
-    "requirementPercent": 100,
-    "records": [
-      {
-        "player": "Nigel",
-        "progress": 100,
-        "nationality": "US",
-        "subdivision": "IL"
-      }
-    ],
-    "gd": {
-      "length": "Long",
-      "objects": 65535,
-      "gameVersion": "2.2",
-      "inGameDifficulty": "Hard Demon",
-      "song": {
-        "id": "1298724",
-        "name": "[TIDAL WAVE] Dion Timmer - Shiawase VIP (Vorlex Remix)",
-        "artist": "Vorlexium",
-        "link": "-"
-      },
-      "songOfficial": false
-    },
-    "aredlPosition": null
-  },
-  {
     "id": 102343052,
-    "position": 27,
+    "position": 26,
     "name": "Space Invaders",
     "difficulty": "Hard",
     "rating": 10.15,
@@ -1127,7 +1088,7 @@ window.DEMONS = [
   },
   {
     "id": 92742742,
-    "position": 28,
+    "position": 27,
     "name": "tower descent",
     "difficulty": "Hard",
     "rating": 10.11,
@@ -1165,11 +1126,50 @@ window.DEMONS = [
     "aredlPosition": null
   },
   {
+    "id": 104968496,
+    "position": 28,
+    "name": "Tidal Line",
+    "difficulty": "Hard",
+    "rating": 10.1,
+    "publisher": "Sp4rce",
+    "creators": [
+      "Sp4rce"
+    ],
+    "verifier": "Nigel",
+    "videoUrl": "https://www.youtube.com/watch?v=cfXQ1ZrKiNY",
+    "thumbnailUrl": "https://i.ytimg.com/vi/cfXQ1ZrKiNY/maxresdefault.jpg",
+    "levelId": 104968496,
+    "description": "175k Obj solo level, a Dancing Line version of Tidal Wave! Original level built by OniLink & More. Tap to change direction! Verified by: NatikosOriginal",
+    "requirementPercent": 100,
+    "records": [
+      {
+        "player": "Nigel",
+        "progress": 100,
+        "nationality": "US",
+        "subdivision": "IL"
+      }
+    ],
+    "gd": {
+      "length": "Long",
+      "objects": 65535,
+      "gameVersion": "2.2",
+      "inGameDifficulty": "Hard Demon",
+      "song": {
+        "id": "1298724",
+        "name": "[TIDAL WAVE] Dion Timmer - Shiawase VIP (Vorlex Remix)",
+        "artist": "Vorlexium",
+        "link": "-"
+      },
+      "songOfficial": false
+    },
+    "aredlPosition": null
+  },
+  {
     "id": 96096712,
     "position": 29,
     "name": "Entropic Dreams",
     "difficulty": "Hard",
-    "rating": 9.94,
+    "rating": 9.95,
     "publisher": "LepszyGD",
     "creators": [
       "LepszyGD"
@@ -1285,7 +1285,7 @@ window.DEMONS = [
     "position": 32,
     "name": "evolutionary theory",
     "difficulty": "Medium",
-    "rating": 7.86,
+    "rating": 7.87,
     "publisher": "MAYEROSA",
     "creators": [
       "MAYEROSA"
@@ -1638,7 +1638,7 @@ window.DEMONS = [
     "position": 41,
     "name": "Zafari",
     "difficulty": "Easy",
-    "rating": 4.91,
+    "rating": 4.9,
     "publisher": "Rustam",
     "creators": [
       "Rustam"
@@ -1833,7 +1833,7 @@ window.DEMONS = [
     "position": 46,
     "name": "well being spot",
     "difficulty": "Easy",
-    "rating": 3.61,
+    "rating": 3.62,
     "publisher": "2003devin",
     "creators": [
       "2003devin"
@@ -2054,47 +2054,8 @@ window.DEMONS = [
     "aredlPosition": null
   },
   {
-    "id": 77292103,
-    "position": 52,
-    "name": "White Space",
-    "difficulty": "Easy",
-    "rating": 2.89,
-    "publisher": "Xender Game",
-    "creators": [
-      "Xender Game"
-    ],
-    "verifier": "Nigel",
-    "videoUrl": "https://www.youtube.com/watch?v=cudGdxMDWBI",
-    "thumbnailUrl": "https://i.ytimg.com/vi/cudGdxMDWBI/maxresdefault.jpg",
-    "levelId": 77292103,
-    "description": "Memories and Reality, are only ONE space, in between...",
-    "requirementPercent": 100,
-    "records": [
-      {
-        "player": "Nigel",
-        "progress": 100,
-        "nationality": "US",
-        "subdivision": "IL"
-      }
-    ],
-    "gd": {
-      "length": "XL",
-      "objects": 65535,
-      "gameVersion": "2.1",
-      "inGameDifficulty": "Easy Demon",
-      "song": {
-        "id": "951493",
-        "name": "Something Different (feat. Talurre)",
-        "artist": "DerpCatOfficial",
-        "link": "-"
-      },
-      "songOfficial": false
-    },
-    "aredlPosition": null
-  },
-  {
     "id": 14000484,
-    "position": 53,
+    "position": 52,
     "name": "Retro Circles",
     "difficulty": "Easy",
     "rating": 2.89,
@@ -2133,7 +2094,7 @@ window.DEMONS = [
   },
   {
     "id": 9864147,
-    "position": 54,
+    "position": 53,
     "name": "Space Circles",
     "difficulty": "Easy",
     "rating": 2.89,
@@ -2163,6 +2124,45 @@ window.DEMONS = [
         "id": "322053",
         "name": "~NK~ Spaceman",
         "artist": "Rukkus",
+        "link": "-"
+      },
+      "songOfficial": false
+    },
+    "aredlPosition": null
+  },
+  {
+    "id": 77292103,
+    "position": 54,
+    "name": "White Space",
+    "difficulty": "Easy",
+    "rating": 2.88,
+    "publisher": "Xender Game",
+    "creators": [
+      "Xender Game"
+    ],
+    "verifier": "Nigel",
+    "videoUrl": "https://www.youtube.com/watch?v=cudGdxMDWBI",
+    "thumbnailUrl": "https://i.ytimg.com/vi/cudGdxMDWBI/maxresdefault.jpg",
+    "levelId": 77292103,
+    "description": "Memories and Reality, are only ONE space, in between...",
+    "requirementPercent": 100,
+    "records": [
+      {
+        "player": "Nigel",
+        "progress": 100,
+        "nationality": "US",
+        "subdivision": "IL"
+      }
+    ],
+    "gd": {
+      "length": "XL",
+      "objects": 65535,
+      "gameVersion": "2.1",
+      "inGameDifficulty": "Easy Demon",
+      "song": {
+        "id": "951493",
+        "name": "Something Different (feat. Talurre)",
+        "artist": "DerpCatOfficial",
         "link": "-"
       },
       "songOfficial": false
@@ -2206,7 +2206,7 @@ window.DEMONS = [
     "position": 56,
     "name": "Ruined Planet",
     "difficulty": "Easy",
-    "rating": 2.79,
+    "rating": 2.78,
     "publisher": "Ene",
     "creators": [
       "Ene"
@@ -2667,7 +2667,7 @@ window.DEMONS = [
     "position": 68,
     "name": "Permafrost Mountain",
     "difficulty": "Easy",
-    "rating": 1.59,
+    "rating": 1.6,
     "publisher": "5ta1ker",
     "creators": [
       "5ta1ker"

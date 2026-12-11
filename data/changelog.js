@@ -33,6 +33,43 @@
 
 window.CHANGELOG = [
   {
+    "date": "2026-12-11",
+    "items": [
+      {
+        "kind": "move",
+        "demon": "Space Circles",
+        "demonId": 9864147,
+        "from": 54,
+        "to": 53,
+        "text": "GD Demon Ladder rating refresh - White Space 2.89 → 2.88"
+      },
+      {
+        "kind": "move",
+        "demon": "Retro Circles",
+        "demonId": 14000484,
+        "from": 53,
+        "to": 52,
+        "text": "GD Demon Ladder rating refresh - White Space 2.89 → 2.88"
+      },
+      {
+        "kind": "move",
+        "demon": "tower descent",
+        "demonId": 92742742,
+        "from": 28,
+        "to": 27,
+        "text": "GD Demon Ladder rating refresh - Tidal Line 10.19 → 10.1"
+      },
+      {
+        "kind": "move",
+        "demon": "Space Invaders",
+        "demonId": 102343052,
+        "from": 27,
+        "to": 26,
+        "text": "GD Demon Ladder rating refresh - Tidal Line 10.19 → 10.1"
+      }
+    ]
+  },
+  {
     "date": "2026-11-21",
     "items": [
       {
