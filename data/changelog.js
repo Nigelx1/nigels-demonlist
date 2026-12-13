@@ -33,6 +33,18 @@
 
 window.CHANGELOG = [
   {
+    "date": "2026-12-13",
+    "items": [
+      {
+        "kind": "add",
+        "demon": "Inane Demon",
+        "demonId": 89743050,
+        "at": 21,
+        "text": "Nigel's clear"
+      }
+    ]
+  },
+  {
     "date": "2026-12-11",
     "items": [
       {
