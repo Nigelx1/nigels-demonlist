@@ -239,7 +239,7 @@ window.GOAL_LEVELS = {
     "name": "rauchkammer",
     "publisher": "Devilmine",
     "difficulty": "Extreme",
-    "rating": 19.89,
+    "rating": 19.9,
     "aredlPosition": 1666,
     "levelId": 146399247,
     "description": "Updated to support Startpositions inside the level",
