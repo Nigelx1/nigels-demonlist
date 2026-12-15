@@ -42,7 +42,7 @@ window.DEMONS = [
     "position": 1,
     "name": "Ghoul",
     "difficulty": "Extreme",
-    "rating": 30.62,
+    "rating": 30.64,
     "publisher": "XavT",
     "creators": [
       "XavT"
@@ -159,7 +159,7 @@ window.DEMONS = [
     "position": 4,
     "name": "cytokinesis",
     "difficulty": "Extreme",
-    "rating": 23.88,
+    "rating": 23.87,
     "publisher": "cherryteam",
     "creators": [
       "cherryteam"
@@ -550,7 +550,7 @@ window.DEMONS = [
     "position": 14,
     "name": "Supersonic",
     "difficulty": "Insane",
-    "rating": 16.87,
+    "rating": 16.88,
     "publisher": "ZenthicAlpha",
     "creators": [
       "ZenthicAlpha"
@@ -595,7 +595,7 @@ window.DEMONS = [
     "position": 15,
     "name": "Dream Travel",
     "difficulty": "Insane",
-    "rating": 16.8,
+    "rating": 16.79,
     "publisher": "SuprianGD",
     "creators": [
       "SuprianGD"
@@ -634,7 +634,7 @@ window.DEMONS = [
     "position": 16,
     "name": "Lit Fuse",
     "difficulty": "Insane",
-    "rating": 16.69,
+    "rating": 16.7,
     "publisher": "KrmaL",
     "creators": [
       "KrmaL"
@@ -748,7 +748,7 @@ window.DEMONS = [
     "position": 19,
     "name": "Poltergeist",
     "difficulty": "Insane",
-    "rating": 15.95,
+    "rating": 15.96,
     "publisher": "Andromeda GMD",
     "creators": [
       "Andromeda GMD"
@@ -878,7 +878,7 @@ window.DEMONS = [
     "position": 22,
     "name": "Inane Demon",
     "difficulty": "Insane",
-    "rating": 15.3,
+    "rating": 15.29,
     "publisher": "KiwiPenguin",
     "creators": [
       "KiwiPenguin"
@@ -1033,7 +1033,7 @@ window.DEMONS = [
     "position": 26,
     "name": "Future Funk",
     "difficulty": "Hard",
-    "rating": 12.95,
+    "rating": 12.96,
     "publisher": "JonathanGD",
     "creators": [
       "JonathanGD"
@@ -1124,8 +1124,47 @@ window.DEMONS = [
     "aredlPosition": null
   },
   {
-    "id": 102343052,
+    "id": 104968496,
     "position": 28,
+    "name": "Tidal Line",
+    "difficulty": "Hard",
+    "rating": 10.2,
+    "publisher": "Sp4rce",
+    "creators": [
+      "Sp4rce"
+    ],
+    "verifier": "Nigel",
+    "videoUrl": "https://www.youtube.com/watch?v=cfXQ1ZrKiNY",
+    "thumbnailUrl": "https://i.ytimg.com/vi/cfXQ1ZrKiNY/maxresdefault.jpg",
+    "levelId": 104968496,
+    "description": "175k Obj solo level, a Dancing Line version of Tidal Wave! Original level built by OniLink & More. Tap to change direction! Verified by: NatikosOriginal",
+    "requirementPercent": 100,
+    "records": [
+      {
+        "player": "Nigel",
+        "progress": 100,
+        "nationality": "US",
+        "subdivision": "IL"
+      }
+    ],
+    "gd": {
+      "length": "Long",
+      "objects": 65535,
+      "gameVersion": "2.2",
+      "inGameDifficulty": "Hard Demon",
+      "song": {
+        "id": "1298724",
+        "name": "[TIDAL WAVE] Dion Timmer - Shiawase VIP (Vorlex Remix)",
+        "artist": "Vorlexium",
+        "link": "-"
+      },
+      "songOfficial": false
+    },
+    "aredlPosition": null
+  },
+  {
+    "id": 102343052,
+    "position": 29,
     "name": "Space Invaders",
     "difficulty": "Hard",
     "rating": 10.15,
@@ -1164,7 +1203,7 @@ window.DEMONS = [
   },
   {
     "id": 92742742,
-    "position": 29,
+    "position": 30,
     "name": "tower descent",
     "difficulty": "Hard",
     "rating": 10.11,
@@ -1196,45 +1235,6 @@ window.DEMONS = [
         "name": "BUTT3RFLi3S >w<",
         "artist": "milkypossum",
         "link": "https://audio.ngfiles.com/1163000/1163253_BUTT3RFLi3S-gtwlt.mp3?f1665117424"
-      },
-      "songOfficial": false
-    },
-    "aredlPosition": null
-  },
-  {
-    "id": 104968496,
-    "position": 30,
-    "name": "Tidal Line",
-    "difficulty": "Hard",
-    "rating": 10.1,
-    "publisher": "Sp4rce",
-    "creators": [
-      "Sp4rce"
-    ],
-    "verifier": "Nigel",
-    "videoUrl": "https://www.youtube.com/watch?v=cfXQ1ZrKiNY",
-    "thumbnailUrl": "https://i.ytimg.com/vi/cfXQ1ZrKiNY/maxresdefault.jpg",
-    "levelId": 104968496,
-    "description": "175k Obj solo level, a Dancing Line version of Tidal Wave! Original level built by OniLink & More. Tap to change direction! Verified by: NatikosOriginal",
-    "requirementPercent": 100,
-    "records": [
-      {
-        "player": "Nigel",
-        "progress": 100,
-        "nationality": "US",
-        "subdivision": "IL"
-      }
-    ],
-    "gd": {
-      "length": "Long",
-      "objects": 65535,
-      "gameVersion": "2.2",
-      "inGameDifficulty": "Hard Demon",
-      "song": {
-        "id": "1298724",
-        "name": "[TIDAL WAVE] Dion Timmer - Shiawase VIP (Vorlex Remix)",
-        "artist": "Vorlexium",
-        "link": "-"
       },
       "songOfficial": false
     },
@@ -1522,7 +1522,7 @@ window.DEMONS = [
     "position": 38,
     "name": "potal",
     "difficulty": "Medium",
-    "rating": 6.29,
+    "rating": 6.28,
     "publisher": "Sillow",
     "creators": [
       "Sillow"
@@ -1675,7 +1675,7 @@ window.DEMONS = [
     "position": 42,
     "name": "penguin industries",
     "difficulty": "Medium",
-    "rating": 5.3,
+    "rating": 5.29,
     "publisher": "Unknown1276",
     "creators": [
       "Unknown1276"
@@ -1909,7 +1909,7 @@ window.DEMONS = [
     "position": 48,
     "name": "well being spot",
     "difficulty": "Easy",
-    "rating": 3.62,
+    "rating": 3.61,
     "publisher": "2003devin",
     "creators": [
       "2003devin"
@@ -2096,7 +2096,7 @@ window.DEMONS = [
     "position": 53,
     "name": "Horizon",
     "difficulty": "Easy",
-    "rating": 2.9,
+    "rating": 2.89,
     "publisher": "Mylon",
     "creators": [
       "Mylon"
@@ -2550,7 +2550,7 @@ window.DEMONS = [
     "position": 65,
     "name": "Ship",
     "difficulty": "Easy",
-    "rating": 1.9,
+    "rating": 1.89,
     "publisher": "SerpTop",
     "creators": [
       "SerpTop"
@@ -3101,7 +3101,7 @@ window.DEMONS = [
     "position": 79,
     "name": "Eternal",
     "difficulty": "Easy",
-    "rating": 1.04,
+    "rating": 1.05,
     "publisher": "YunHaSeu14",
     "creators": [
       "YunHaSeu14"

@@ -33,6 +33,19 @@
 
 window.CHANGELOG = [
   {
+    "date": "2026-12-15",
+    "items": [
+      {
+        "kind": "move",
+        "demon": "Tidal Line",
+        "demonId": 104968496,
+        "from": 30,
+        "to": 28,
+        "text": "GD Demon Ladder rating refresh - Tidal Line 10.1 → 10.2"
+      }
+    ]
+  },
+  {
     "date": "2026-12-14",
     "items": [
       {
