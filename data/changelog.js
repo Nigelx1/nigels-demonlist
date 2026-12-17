@@ -37,6 +37,13 @@ window.CHANGELOG = [
     "items": [
       {
         "kind": "add",
+        "demon": "Living Open",
+        "demonId": 96716452,
+        "at": 44,
+        "text": "Nigel's clear"
+      },
+      {
+        "kind": "add",
         "demon": "Future Funk II",
         "demonId": 59626284,
         "at": 11,

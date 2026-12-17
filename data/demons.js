@@ -1748,8 +1748,39 @@ window.DEMONS = [
     "aredlPosition": null
   },
   {
-    "id": 29619645,
+    "id": 96716452,
     "position": 44,
+    "name": "Living Open",
+    "difficulty": "Medium",
+    "rating": 5.15,
+    "publisher": "MaFFaKa",
+    "creators": [
+      "MaFFaKa"
+    ],
+    "verifier": "Nigel",
+    "videoUrl": "https://www.youtube.com/watch?v=NKIg8lm48jk",
+    "thumbnailUrl": "https://i.ytimg.com/vi/NKIg8lm48jk/maxresdefault.jpg",
+    "levelId": 96716452,
+    "description": "Creators: WarningGoat, Kotoriii, AlaskaFX, TheDolb1natoR, iMinAY, Kapycta999, UsteX, rndx, FawksGD, Electro543, Pineapple Cat and me :)",
+    "requirementPercent": 100,
+    "records": [
+      {
+        "player": "Nigel",
+        "progress": 100,
+        "nationality": "US",
+        "subdivision": "IL"
+      }
+    ],
+    "gd": {
+      "length": "Long",
+      "objects": 69888,
+      "inGameDifficulty": "Medium Demon"
+    },
+    "aredlPosition": null
+  },
+  {
+    "id": 29619645,
+    "position": 45,
     "name": "Zafari",
     "difficulty": "Easy",
     "rating": 4.9,
@@ -1787,7 +1818,7 @@ window.DEMONS = [
   },
   {
     "id": 220369,
-    "position": 45,
+    "position": 46,
     "name": "Theory of Jumping",
     "difficulty": "Medium",
     "rating": 4.76,
@@ -1824,7 +1855,7 @@ window.DEMONS = [
   },
   {
     "id": 3,
-    "position": 46,
+    "position": 47,
     "name": "Deadlocked",
     "difficulty": "Official",
     "rating": 4.67,
@@ -1862,7 +1893,7 @@ window.DEMONS = [
   },
   {
     "id": 2997354,
-    "position": 47,
+    "position": 48,
     "name": "DeCode",
     "difficulty": "Easy",
     "rating": 4.11,
@@ -1906,7 +1937,7 @@ window.DEMONS = [
   },
   {
     "id": 8660411,
-    "position": 48,
+    "position": 49,
     "name": "Death Moon",
     "difficulty": "Easy",
     "rating": 3.82,
@@ -1944,7 +1975,7 @@ window.DEMONS = [
   },
   {
     "id": 63277477,
-    "position": 49,
+    "position": 50,
     "name": "well being spot",
     "difficulty": "Easy",
     "rating": 3.61,
@@ -1983,7 +2014,7 @@ window.DEMONS = [
   },
   {
     "id": 111286661,
-    "position": 50,
+    "position": 51,
     "name": "MUNDUS SANGUINANS",
     "difficulty": "Easy",
     "rating": 3.21,
@@ -2022,7 +2053,7 @@ window.DEMONS = [
   },
   {
     "id": 7116121,
-    "position": 51,
+    "position": 52,
     "name": "Problematic",
     "difficulty": "Easy",
     "rating": 3.13,
@@ -2060,7 +2091,7 @@ window.DEMONS = [
   },
   {
     "id": 2,
-    "position": 52,
+    "position": 53,
     "name": "Theory of Everything 2",
     "difficulty": "Official",
     "rating": 3.06,
@@ -2092,7 +2123,7 @@ window.DEMONS = [
   },
   {
     "id": 90475473,
-    "position": 53,
+    "position": 54,
     "name": "Change of Scene",
     "difficulty": "Easy",
     "rating": 3.05,
@@ -2131,7 +2162,7 @@ window.DEMONS = [
   },
   {
     "id": 14850167,
-    "position": 54,
+    "position": 55,
     "name": "Horizon",
     "difficulty": "Easy",
     "rating": 2.89,
@@ -2169,7 +2200,7 @@ window.DEMONS = [
   },
   {
     "id": 14000484,
-    "position": 55,
+    "position": 56,
     "name": "Retro Circles",
     "difficulty": "Easy",
     "rating": 2.89,
@@ -2208,7 +2239,7 @@ window.DEMONS = [
   },
   {
     "id": 9864147,
-    "position": 56,
+    "position": 57,
     "name": "Space Circles",
     "difficulty": "Easy",
     "rating": 2.89,
@@ -2246,7 +2277,7 @@ window.DEMONS = [
   },
   {
     "id": 77292103,
-    "position": 57,
+    "position": 58,
     "name": "White Space",
     "difficulty": "Easy",
     "rating": 2.88,
@@ -2285,7 +2316,7 @@ window.DEMONS = [
   },
   {
     "id": 1,
-    "position": 58,
+    "position": 59,
     "name": "Clubstep",
     "difficulty": "Official",
     "rating": 2.84,
@@ -2317,7 +2348,7 @@ window.DEMONS = [
   },
   {
     "id": 184880,
-    "position": 59,
+    "position": 60,
     "name": "Ruined Planet",
     "difficulty": "Easy",
     "rating": 2.78,
@@ -2355,7 +2386,7 @@ window.DEMONS = [
   },
   {
     "id": 82804029,
-    "position": 60,
+    "position": 61,
     "name": "Endless Descent",
     "difficulty": "Easy",
     "rating": 2.68,
@@ -2394,7 +2425,7 @@ window.DEMONS = [
   },
   {
     "id": 1347537,
-    "position": 61,
+    "position": 62,
     "name": "invisible clubstep",
     "difficulty": "Easy",
     "rating": 2.61,
@@ -2431,7 +2462,7 @@ window.DEMONS = [
   },
   {
     "id": 81391957,
-    "position": 62,
+    "position": 63,
     "name": "PXTTXRN SXXKXR",
     "difficulty": "Easy",
     "rating": 2.04,
@@ -2470,7 +2501,7 @@ window.DEMONS = [
   },
   {
     "id": 49901047,
-    "position": 63,
+    "position": 64,
     "name": "End Line",
     "difficulty": "Easy",
     "rating": 1.98,
@@ -2509,7 +2540,7 @@ window.DEMONS = [
   },
   {
     "id": 13037894,
-    "position": 64,
+    "position": 65,
     "name": "infinite circles",
     "difficulty": "Easy",
     "rating": 1.97,
@@ -2548,7 +2579,7 @@ window.DEMONS = [
   },
   {
     "id": 11317271,
-    "position": 65,
+    "position": 66,
     "name": "Blue Hell",
     "difficulty": "Easy",
     "rating": 1.92,
@@ -2585,7 +2616,7 @@ window.DEMONS = [
   },
   {
     "id": 57012656,
-    "position": 66,
+    "position": 67,
     "name": "Ship",
     "difficulty": "Easy",
     "rating": 1.89,
@@ -2624,7 +2655,7 @@ window.DEMONS = [
   },
   {
     "id": 89886591,
-    "position": 67,
+    "position": 68,
     "name": "iSpyWithMyLittleEye",
     "difficulty": "Easy",
     "rating": 1.87,
@@ -2663,7 +2694,7 @@ window.DEMONS = [
   },
   {
     "id": 28352064,
-    "position": 68,
+    "position": 69,
     "name": "The Farewell",
     "difficulty": "Easy",
     "rating": 1.8,
@@ -2702,7 +2733,7 @@ window.DEMONS = [
   },
   {
     "id": 76582313,
-    "position": 69,
+    "position": 70,
     "name": "The Long Walk Home",
     "difficulty": "Easy",
     "rating": 1.73,
@@ -2741,7 +2772,7 @@ window.DEMONS = [
   },
   {
     "id": 848722,
-    "position": 70,
+    "position": 71,
     "name": "Lights And Thunder",
     "difficulty": "Easy",
     "rating": 1.63,
@@ -2778,7 +2809,7 @@ window.DEMONS = [
   },
   {
     "id": 80790301,
-    "position": 71,
+    "position": 72,
     "name": "Permafrost Mountain",
     "difficulty": "Easy",
     "rating": 1.6,
@@ -2816,7 +2847,7 @@ window.DEMONS = [
   },
   {
     "id": 127078077,
-    "position": 72,
+    "position": 73,
     "name": "Volcano",
     "difficulty": "Easy",
     "rating": 1.25,
@@ -2855,7 +2886,7 @@ window.DEMONS = [
   },
   {
     "id": 56587109,
-    "position": 73,
+    "position": 74,
     "name": "phjork",
     "difficulty": "Easy",
     "rating": 1.2,
@@ -2900,7 +2931,7 @@ window.DEMONS = [
   },
   {
     "id": 128665322,
-    "position": 74,
+    "position": 75,
     "name": "red alert",
     "difficulty": "Easy",
     "rating": 1.19,
@@ -2945,7 +2976,7 @@ window.DEMONS = [
   },
   {
     "id": 56210242,
-    "position": 75,
+    "position": 76,
     "name": "Shiver",
     "difficulty": "Easy",
     "rating": 1.16,
@@ -2984,7 +3015,7 @@ window.DEMONS = [
   },
   {
     "id": 5904109,
-    "position": 76,
+    "position": 77,
     "name": "Platinum Adventure",
     "difficulty": "Easy",
     "rating": 1.13,
@@ -3023,7 +3054,7 @@ window.DEMONS = [
   },
   {
     "id": 566659,
-    "position": 77,
+    "position": 78,
     "name": "demon mixed",
     "difficulty": "Easy",
     "rating": 1.11,
@@ -3060,7 +3091,7 @@ window.DEMONS = [
   },
   {
     "id": 126762295,
-    "position": 78,
+    "position": 79,
     "name": "SCORIGAMI",
     "difficulty": "Easy",
     "rating": 1.08,
@@ -3098,7 +3129,7 @@ window.DEMONS = [
   },
   {
     "id": 55520,
-    "position": 79,
+    "position": 80,
     "name": "THE LIGHTNING ROAD",
     "difficulty": "Easy",
     "rating": 1.05,
@@ -3136,7 +3167,7 @@ window.DEMONS = [
   },
   {
     "id": 88494611,
-    "position": 80,
+    "position": 81,
     "name": "Eternal",
     "difficulty": "Easy",
     "rating": 1.05,
@@ -3175,7 +3206,7 @@ window.DEMONS = [
   },
   {
     "id": 13519,
-    "position": 81,
+    "position": 82,
     "name": "The Nightmare",
     "difficulty": "Easy",
     "rating": 1.04,
