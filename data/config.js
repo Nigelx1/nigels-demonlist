@@ -93,7 +93,7 @@ window.SITE = {
   // an AREDL placement over the whole AREDL: rating = a + b * position^exponent.
   // Extremes on the AREDL are ordered and scored by it (DL.demonRating), so the
   // list follows AREDL placement; everything else uses its own GDDL rating.
-  aredlFit: { a: 43.5495, b: -1.329151, exponent: 0.39, points: 1670, r2: 0.9734, fitted: "2026-12-15" },
+  aredlFit: { a: 43.2071, b: -1.218278, exponent: 0.4, points: 1670, r2: 0.9734, fitted: "2026-12-17" },
   // ---------------------------------------------------------------------------
   // SCORING
   // A 100% completion of the #1 (highest-rated) demon is worth `topScore`.

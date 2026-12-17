@@ -54,7 +54,7 @@ window.GOAL_LEVELS = {
     "publisher": "nikroplays",
     "difficulty": "Extreme",
     "rating": 21.19,
-    "aredlPosition": 1429,
+    "aredlPosition": 1430,
     "levelId": 20761188,
     "description": "Reverified by EndLevel, Fixed the 2.1 Bug :)",
     "requirementPercent": 100,

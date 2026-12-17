@@ -119,7 +119,7 @@ window.DEMONS = [
     "position": 3,
     "name": "Bloodbath",
     "difficulty": "Extreme",
-    "rating": 23.98,
+    "rating": 23.97,
     "publisher": "Riot",
     "creators": [
       "Riot"
@@ -237,7 +237,7 @@ window.DEMONS = [
     "position": 6,
     "name": "Steel Terrors",
     "difficulty": "Extreme",
-    "rating": 21.53,
+    "rating": 21.54,
     "publisher": "DreamZoneGD",
     "creators": [
       "DreamZoneGD"
@@ -269,7 +269,7 @@ window.DEMONS = [
       },
       "songOfficial": false
     },
-    "aredlPosition": 1275
+    "aredlPosition": 1274
   },
   {
     "id": 30219145,
@@ -307,14 +307,14 @@ window.DEMONS = [
       },
       "songOfficial": false
     },
-    "aredlPosition": 1441
+    "aredlPosition": 1442
   },
   {
     "id": 114933189,
     "position": 8,
     "name": "Through The Decay",
     "difficulty": "Extreme",
-    "rating": 20.1,
+    "rating": 20.11,
     "publisher": "sparktwo",
     "creators": [
       "sparktwo"
@@ -1162,47 +1162,8 @@ window.DEMONS = [
     "aredlPosition": null
   },
   {
-    "id": 104968496,
-    "position": 29,
-    "name": "Tidal Line",
-    "difficulty": "Hard",
-    "rating": 10.2,
-    "publisher": "Sp4rce",
-    "creators": [
-      "Sp4rce"
-    ],
-    "verifier": "Nigel",
-    "videoUrl": "https://www.youtube.com/watch?v=cfXQ1ZrKiNY",
-    "thumbnailUrl": "https://i.ytimg.com/vi/cfXQ1ZrKiNY/maxresdefault.jpg",
-    "levelId": 104968496,
-    "description": "175k Obj solo level, a Dancing Line version of Tidal Wave! Original level built by OniLink & More. Tap to change direction! Verified by: NatikosOriginal",
-    "requirementPercent": 100,
-    "records": [
-      {
-        "player": "Nigel",
-        "progress": 100,
-        "nationality": "US",
-        "subdivision": "IL"
-      }
-    ],
-    "gd": {
-      "length": "Long",
-      "objects": 65535,
-      "gameVersion": "2.2",
-      "inGameDifficulty": "Hard Demon",
-      "song": {
-        "id": "1298724",
-        "name": "[TIDAL WAVE] Dion Timmer - Shiawase VIP (Vorlex Remix)",
-        "artist": "Vorlexium",
-        "link": "-"
-      },
-      "songOfficial": false
-    },
-    "aredlPosition": null
-  },
-  {
     "id": 102343052,
-    "position": 30,
+    "position": 29,
     "name": "Space Invaders",
     "difficulty": "Hard",
     "rating": 10.15,
@@ -1233,6 +1194,45 @@ window.DEMONS = [
         "id": "865364",
         "name": "Teminite & MDK - Space Invaders",
         "artist": "Teminite",
+        "link": "-"
+      },
+      "songOfficial": false
+    },
+    "aredlPosition": null
+  },
+  {
+    "id": 104968496,
+    "position": 30,
+    "name": "Tidal Line",
+    "difficulty": "Hard",
+    "rating": 10.12,
+    "publisher": "Sp4rce",
+    "creators": [
+      "Sp4rce"
+    ],
+    "verifier": "Nigel",
+    "videoUrl": "https://www.youtube.com/watch?v=cfXQ1ZrKiNY",
+    "thumbnailUrl": "https://i.ytimg.com/vi/cfXQ1ZrKiNY/maxresdefault.jpg",
+    "levelId": 104968496,
+    "description": "175k Obj solo level, a Dancing Line version of Tidal Wave! Original level built by OniLink & More. Tap to change direction! Verified by: NatikosOriginal",
+    "requirementPercent": 100,
+    "records": [
+      {
+        "player": "Nigel",
+        "progress": 100,
+        "nationality": "US",
+        "subdivision": "IL"
+      }
+    ],
+    "gd": {
+      "length": "Long",
+      "objects": 65535,
+      "gameVersion": "2.2",
+      "inGameDifficulty": "Hard Demon",
+      "song": {
+        "id": "1298724",
+        "name": "[TIDAL WAVE] Dion Timmer - Shiawase VIP (Vorlex Remix)",
+        "artist": "Vorlexium",
         "link": "-"
       },
       "songOfficial": false
@@ -1283,7 +1283,7 @@ window.DEMONS = [
     "position": 32,
     "name": "Entropic Dreams",
     "difficulty": "Hard",
-    "rating": 9.95,
+    "rating": 9.96,
     "publisher": "LepszyGD",
     "creators": [
       "LepszyGD"
@@ -1713,7 +1713,7 @@ window.DEMONS = [
     "position": 43,
     "name": "penguin industries",
     "difficulty": "Medium",
-    "rating": 5.29,
+    "rating": 5.3,
     "publisher": "Unknown1276",
     "creators": [
       "Unknown1276"
@@ -2351,7 +2351,7 @@ window.DEMONS = [
     "position": 60,
     "name": "Ruined Planet",
     "difficulty": "Easy",
-    "rating": 2.78,
+    "rating": 2.79,
     "publisher": "Ene",
     "creators": [
       "Ene"
@@ -2812,7 +2812,7 @@ window.DEMONS = [
     "position": 72,
     "name": "Permafrost Mountain",
     "difficulty": "Easy",
-    "rating": 1.6,
+    "rating": 1.59,
     "publisher": "5ta1ker",
     "creators": [
       "5ta1ker"

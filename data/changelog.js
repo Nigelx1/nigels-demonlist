@@ -36,6 +36,14 @@ window.CHANGELOG = [
     "date": "2026-12-17",
     "items": [
       {
+        "kind": "move",
+        "demon": "Space Invaders",
+        "demonId": 102343052,
+        "from": 30,
+        "to": 29,
+        "text": "GD Demon Ladder rating refresh - Tidal Line 10.2 → 10.12"
+      },
+      {
         "kind": "add",
         "demon": "Living Open",
         "demonId": 96716452,
