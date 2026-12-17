@@ -33,6 +33,18 @@
 
 window.CHANGELOG = [
   {
+    "date": "2026-12-17",
+    "items": [
+      {
+        "kind": "add",
+        "demon": "Future Funk II",
+        "demonId": 59626284,
+        "at": 11,
+        "text": "Nigel's clear"
+      }
+    ]
+  },
+  {
     "date": "2026-12-15",
     "items": [
       {
